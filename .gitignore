@@ -24,6 +24,8 @@ venv/
 crash.log
 *.tfvars
 *.tfvars.json
+tfplan
 
 #Environment variables and secrets
 .env
+
